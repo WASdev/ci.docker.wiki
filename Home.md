@@ -10,6 +10,7 @@
 *  [WebSphere under Docker: from Development to Production](https://developer.ibm.com/wasdev/blog/2015/04/02/websphere-docker-development-production/)
 *  [New Docker images for Java EE 7](https://developer.ibm.com/wasdev/blog/2015/09/16/new-docker-images-java-ee-7/)
 *  [Deploy Java OpenAPI microservices in containers using Liberty, Kubernetes, and IBM Cloud](https://developer.ibm.com/wasdev/docs/deploy-java-microservice-open-apis-in-containers-using-websphere-kubernetes-and-ibm-cloud/)
+*  [developerWorks: Build and extend Docker container images with middleware functions](https://www.ibm.com/developerworks/library/mw-1608-tost-trs/index.html)
 
 ## Presentations
 *  [InterConnect 2017: WebSphere Liberty and IBM Containers](https://www.slideshare.net/davidcurrie/websphere-liberty-and-ibm-containers-the-perfect-combination-for-java-microservices)
