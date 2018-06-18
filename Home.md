@@ -21,3 +21,9 @@
 *  [YouTube Playlists: WebSphere and Docker](https://www.youtube.com/user/WASdev/playlists?shelf_id=9&view=50&sort=dd)
 *  [IMWUC: Containers, Docker and Microservice Best Practices](https://www.imwuc.org/p/do/sd/topic=1573&sid=3301)
 *  [IMWUC: WAS Liberty and Docker](https://www.imwuc.org/p/do/sd/topic=1487&sid=3055)
+
+## Best Practices
+*  https://docs.docker.com/develop/dev-best-practices/
+*  https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
+*  https://docs.docker.com/compliance/
+*  https://www.ibm.com/cloud/garage/architectures/application-modernization/reference-architecture 
